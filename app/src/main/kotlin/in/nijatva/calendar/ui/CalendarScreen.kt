@@ -1,4 +1,4 @@
-package in.nijatva.calendar.ui
+package `in`.nijatva.calendar.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -36,9 +36,9 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import in.nijatva.calendar.R
-import in.nijatva.calendar.data.Event
-import in.nijatva.calendar.data.Events
+import `in`.nijatva.calendar.R
+import `in`.nijatva.calendar.data.Event
+import `in`.nijatva.calendar.data.Events
 import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Date
