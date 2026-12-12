@@ -1,4 +1,4 @@
-package in.nijatva.calendar.data
+package `in`.nijatva.calendar.data
 
 import android.content.Context
 import org.json.JSONArray
