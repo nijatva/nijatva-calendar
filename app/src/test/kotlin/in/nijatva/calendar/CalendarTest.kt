@@ -1,7 +1,7 @@
-package in.nijatva.calendar
+package `in`.nijatva.calendar
 
-import in.nijatva.calendar.data.Event
-import in.nijatva.calendar.data.Events
+import `in`.nijatva.calendar.data.Event
+import `in`.nijatva.calendar.data.Events
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
