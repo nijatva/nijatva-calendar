@@ -1,4 +1,4 @@
-package in.nijatva.calendar.ui
+package `in`.nijatva.calendar.ui
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -6,7 +6,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.colorResource
-import in.nijatva.calendar.R
+import `in`.nijatva.calendar.R
 
 /**
  * Material3 scheme built from the nijatva-design tokens (res/values/colors.xml and
