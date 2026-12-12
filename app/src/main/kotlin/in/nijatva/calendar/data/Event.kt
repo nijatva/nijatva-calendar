@@ -1,4 +1,4 @@
-package in.nijatva.calendar.data
+package `in`.nijatva.calendar.data
 
 /**
  * One event. `day` is the local date at midnight in millis, `startMinute` is minutes from
